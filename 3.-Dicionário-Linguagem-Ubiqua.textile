@@ -11,3 +11,5 @@
 **Autoatendimento:** Se refere a qualquer tipo de atendimento em que os clientes são capazes de solucionarem suas dúvidas ou realizarem alguma ação por conta própria, sem a necessidade de interação com um funcionário humano da empresa.
 
 **Cozinha:** Equipe que realizará o preparo dos pedidos.
+
+**Monitor:** Tela que irá exibir os pedidos e seus status para a cozinha e clientes.
