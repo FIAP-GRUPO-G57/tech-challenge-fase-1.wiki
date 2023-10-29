@@ -6,8 +6,7 @@ Bem vindo ao projeto da equipe G57!
 
 * Alexandre
 
-* Daniel Pereira
-  RM352377 
+* Daniel Pereira - RM352377 
 
 * Gian
 
