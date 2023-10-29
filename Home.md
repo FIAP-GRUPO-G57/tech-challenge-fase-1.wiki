@@ -1,7 +1,7 @@
 Bem vindo ao projeto da equipe G57!
 
 
-## Integrantes do grupo:
+## Integrantes do grupo
 * Adriano
 
 * Alexandre
